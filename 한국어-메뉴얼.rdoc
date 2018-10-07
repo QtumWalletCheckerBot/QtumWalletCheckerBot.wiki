@@ -15,7 +15,7 @@
  4. 시작프로그램 폴더에 wallet_checker.exe 파일의 단축아이콘을 생성합니다. (부팅시 자동 실행하기 위해서)
 
 
- 5. 좌측 페이지를 참고하여 텔레그램 API 키 발급 - https://www.sohamkamani.com/blog/2016/09/21/making-a-telegram-bot/   
+ 5. 우측 페이지를 참고하여 텔레그램 API 키 발급 - https://www.sohamkamani.com/blog/2016/09/21/making-a-telegram-bot/   
   - 페이지 내용 요약 :
    5.1. 텔레그램 어플에서 botfather 계정 검색
    5.2. /newbot 입력
