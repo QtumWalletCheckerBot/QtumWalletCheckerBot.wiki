@@ -6,7 +6,7 @@
 
 
  2. 최신 릴리즈 버전을 다운받아 Qtum Core Wallet 실행 파일이 있는 경로에 압축을 풀어줍니다. 모든 파일들이 같은 폴더에 위치하게 합니다.
-     - https://github.com/QtumWalletCheckerBot/QtumWalletCheckerBot/releases
+     - https://github.com/QtumWalletCheckerBot/QtumWalletCheckerBot/releases/download/1.0.0/QWCB_Release_2018_10_7.7z
 
 
  3. Windows키 + R 을 눌러 실행창을 열고 Shell:Startup 입력 후 엔터
